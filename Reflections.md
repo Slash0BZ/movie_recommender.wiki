@@ -1,0 +1,11 @@
+## Merging code
+
+We should have merged code with the front end team sooner. There are some problems exist in the final version of the front-end code, if we have merged earlier, we could have spotted the error and ask them to fix it. For example, our learning API accepts a list of candidate movies and sort the list by the likelihood that a user may like it. The front end may pass a candidate list with some movies that are already in the user history, causing the learner to return a movie that a user has watched. This is not an error on the learning end, but it is something we can ask to fix.
+
+## Choosing models
+
+The learning model selected may not be the best. We used SVM for binary classification for each movie, but it may not produce the optimal results to this kind of task according to the academic papers. Things like collaborative filtering may performs better. However, given the learning scenario (in this case predicting whether a movie is above average rating or not with a fixed feature vector), this algorithm (SVM) and its parameters were selected from numerous experiments. It is true that there are other scenarios to model this problem and get better results, but our solution is reliable and relatively simple to implement.
+
+## User feedback
+
+We should have added a phrase to give this product to our friends to try. As you can imagine, movie recommending results is relatively hard to measure. (We used real world user ratings during the evaluation section, this is one way). For example, after giving The Lord Of Rings One and The Lord Of Rings Two a very high score, you may expect the recommender to pick the third movie in the same series if it is presented in the candidate list. However, it may not be the case. There could be a better fit that better aligns with the first two movies's features than the third one. So giving the product for user experiment feedback is effective, and this is the only case that the user can realize the magic: by actually watching the movies recommended. 
